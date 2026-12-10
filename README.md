@@ -1,4 +1,4 @@
-# 🩺 Hybrid Multimodal AI for NAFLD Severity Prediction
+# 🩺 Hybrid Multimodal AI for NAFLD Disease Detection
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/UI-Elite--Dashboard-blueviolet.svg)](https://streamlit.io/)
